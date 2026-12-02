@@ -1,0 +1,6 @@
+{
+  "name": "SpendWise – Personal Expense Tracker",
+  "description": "A clean, responsive personal expense tracker to record daily income and expenses, manage transactions, and understand spending habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
